@@ -4,7 +4,7 @@
 
 * [Bottle](bottle)
 * [Plone](plone)
-* Drupal
+* [Drupal](drupal)
 
-Successfully complete an application integration with Nginx and Shibboleth?  Create an issue with your configuration content and we'll add it here!
+Successfully completed an application integration with Nginx and Shibboleth?  Create an issue with your configuration content and we'll add it here!
 

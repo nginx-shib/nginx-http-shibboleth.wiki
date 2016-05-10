@@ -2,7 +2,7 @@
 
 ## Application configuration
 
-* Bottle
+* [Bottle](bottle)
 * Plone
 * Drupal
 

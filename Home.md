@@ -3,6 +3,7 @@
 ## Application configuration
 
 * [Bottle](bottle)
+* [Open Journal Systems (OJS)](Open-Journal-Systems-(OJS))
 * [Plone](plone)
 * [Drupal](drupal)
 

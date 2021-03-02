@@ -6,8 +6,9 @@ With FastCGI (or other non-HTTP proxy) hosting of our application, we can avoid 
 
 ## OJS v3.x
 
-OJS 3's [Shibboleth plugin](https://github.com/pkp/shibboleth) has support for optional
-implicit authentication.
+OJS 3's [Shibboleth plugin](https://github.com/pkp/shibboleth) has support for
+mandatory or optional implicit authentication -- the configuration for both types of
+configuration.
 
 In short, the configuration below sets up one specific endpoint to receive the Shibboleth
 variables (`/shibboleth/shibLogin`) and sets OJS up to allow Shibboleth authentication
@@ -24,7 +25,7 @@ and read a user's data from corresponding environment variables.
 1. Under `Shibboleth Authentication Plugin`, click `Settings` and enter the following:
 
    * Shibboleth SP path: `/Shibboleth.sso/Login`
-   * HTTP Headers - set these as per your `nginx.conf`:
+   * `$_SERVER` environment variable keys - set these as per your `nginx.conf`:
      * Shibboleth UIN: `EMAIL`
      * Shibboleth first or given name: `GIVENNAME`
      * Shibboleth last, family, or surname: `SN`
